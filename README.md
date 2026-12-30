@@ -8,7 +8,7 @@ Status: first version, 24 December 2026. Tested on French only, on two old novel
 
 ## Use it
 
-Open `dist/readback.html` in a browser and press **Show me an example**. That page alone finds lines that are missing, added, repeated or left untranslated, and wrong names. Your files stay in the browser.
+Open [the live page](https://rajak73.github.io/readback/), or `dist/readback.html` from a clone, in a browser and press **Show me an example**. That page alone finds lines that are missing, added, repeated or left untranslated, and wrong names. Your files stay in the browser.
 
 The full version also reads the translation back into your language. It needs [Node 20 or newer](https://nodejs.org), and nothing else:
 
