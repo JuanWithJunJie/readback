@@ -73,6 +73,8 @@ Use it only for a book whose translation rights are yours. A publisher or an ear
 
 ## Work on it
 
-`npm test` runs 27 checks. `npm run build` makes the page again. There are no packages to install.
+`npm test` runs the tests. `npm run build` makes the page again. There are no packages to install.
+
+The page bundles `web/` and the files listed in `CODE` in `src/page.js`. After changing any of them, run `npm run build` and commit `dist/readback.html` with your change: CI checks that it matches the code.
 
 The free engine is [Bergamot](https://github.com/browsermt/bergamot-translator) (MPL-2.0) with [Mozilla's translation models](https://github.com/mozilla/translations). Both are downloaded on first use from npm and Mozilla's storage, and are not part of this folder. A public service should host its own copy.
